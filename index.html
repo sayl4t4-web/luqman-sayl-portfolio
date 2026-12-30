@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Luqman Sayl - Freelance Web Developer creating modern, responsive business websites.">
+<title>Luqman Sayl | Web Developer</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080d19;color:#fff;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:1150px;margin:auto}
+header{position:sticky;top:0;background:#080d19ee;backdrop-filter:blur(12px);z-index:10;border-bottom:1px solid #ffffff14}
+nav{height:75px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:23px;font-weight:bold;color:#62a8ff}
+nav ul{display:flex;gap:24px;list-style:none}
+nav a:hover{color:#62a8ff}
+.hero{min-height:620px;display:flex;align-items:center;background:radial-gradient(circle at 80% 30%,#123b7055,transparent 35%)}
+.hero-content{max-width:750px;padding:90px 0}
+.tag{color:#69aaff;letter-spacing:2px;font-size:13px;font-weight:bold}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.12;margin:22px 0}
+h1 span{color:#62a8ff}
+.hero p{color:#aab7cb;font-size:18px;max-width:650px}
+.actions{display:flex;gap:15px;margin-top:30px;flex-wrap:wrap}
+.btn{padding:13px 25px;border-radius:8px;background:#3989f7;font-weight:bold;display:inline-block}
+.btn.secondary{background:transparent;border:1px solid #52647d}
+section{padding:90px 0}
+.section-title{text-align:center;font-size:36px;margin-bottom:12px}
+.section-desc{text-align:center;color:#9eabc0;margin-bottom:45px}
+.about-grid,.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.panel,.service,.project,.contact-box{background:#111b2c;border:1px solid #263650;border-radius:15px;padding:28px}
+.panel p,.service p,.project p,.contact-box p{color:#aab7cb}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.skills span{background:#1c3150;padding:7px 13px;border-radius:20px;color:#a9d0ff;font-size:13px}
+.services-grid,.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service h3,.project h3{margin:12px 0}
+.service .symbol{font-size:30px;color:#65aaff}
+.project{padding:0;overflow:hidden}
+.project-image{height:170px;background:linear-gradient(135deg,#123b70,#2879b9);display:grid;place-items:center;font-size:35px;font-weight:bold;color:white}
+.project-content{padding:22px}
+.project a{color:#70b1ff;display:inline-block;margin-top:12px}
+.contact-box{margin-bottom:15px}
+.contact-box a{color:#72b5ff}
+footer{text-align:center;padding:30px;color:#8292aa;border-top:1px solid #263650}
+@media(max-width:750px){
+nav{height:auto;padding:18px 0;align-items:flex-start;gap:15px;flex-direction:column}
+nav ul{gap:14px;flex-wrap:wrap;font-size:13px}
+.hero{min-height:550px}
+section{padding:65px 0}
+.about-grid,.contact-grid,.services-grid,.projects-grid{grid-template-columns:1fr}
+.section-title{font-size:29px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container">
+<nav>
+<a class="logo" href="#home">Luqman Sayl.</a>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+<div class="tag">FREELANCE WEB DEVELOPER</div>
+<h1>Building Modern<br>Websites for <span>Your Business.</span></h1>
+<p>I create professional, responsive and user-friendly websites that help businesses build a strong online presence.</p>
+<div class="actions">
+<a class="btn" href="#contact">Let's Work Together</a>
+<a class="btn secondary" href="#projects">View My Work</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<h2 class="section-title">About Me</h2>
+<p class="section-desc">A little introduction about my work</p>
+<div class="about-grid">
+<div class="panel">
+<h3>Hello, I'm Luqman Sayl.</h3>
+<p>I am a freelance web developer focused on building modern business websites and digital experiences. I enjoy turning ideas into clean, functional and responsive websites.</p>
+<p style="margin-top:15px">My goal is to help businesses and individuals present their services professionally online.</p>
+</div>
+<div class="panel">
+<h3>My Skills</h3>
+<div class="skills">
+<span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span><span>GitHub</span><span>Supabase</span><span>Web Design</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<h2 class="section-title">My Services</h2>
+<p class="section-desc">Professional solutions for your business</p>
+<div class="services-grid">
+<div class="service"><div class="symbol">✦</div><h3>Business Websites</h3><p>Modern websites that introduce your business and services to the world.</p></div>
+<div class="service"><div class="symbol">▣</div><h3>Landing Pages</h3><p>Beautiful landing pages designed to present your products and attract customers.</p></div>
+<div class="service"><div class="symbol">◈</div><h3>Responsive Design</h3><p>Websites that look and work smoothly on phones, tablets and computers.</p></div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<h2 class="section-title">My Projects</h2>
+<p class="section-desc">Some of my web development work</p>
+<div class="projects-grid">
+<div class="project">
+<div class="project-image">Roshan Academy</div>
+<div class="project-content">
+<h3>Roshan Academy</h3>
+<p>An online learning platform supporting Pashto and English education.</p>
+<a href="https://academy.sayl4t4.workers.dev/" target="_blank">Visit Project ↗</a>
+</div>
+</div>
+<div class="project">
+<div class="project-image">Web Design</div>
+<div class="project-content">
+<h3>Business Websites</h3>
+<p>Professional web design concepts for businesses and individuals.</p>
+</div>
+</div>
+<div class="project">
+<div class="project-image">Your Project</div>
+<div class="project-content">
+<h3>Let's Build Together</h3>
+<p>Have an idea? Let's turn it into a professional website.</p>
+<a href="#contact">Start a Project ↗</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<h2 class="section-title">Let's Work Together</h2>
+<p class="section-desc">Have a project in mind? Get in touch.</p>
+<div class="contact-grid">
+<div>
+<h3 style="font-size:27px;margin-bottom:15px">Let's build something great.</h3>
+<p style="color:#aab7cb">I'm open to freelance projects and remote opportunities worldwide.</p>
+</div>
+<div>
+<div class="contact-box"><h3>Email</h3><p><a href="mailto:luqmansayl58@gmail.com">luqmansayl58@gmail.com</a></p></div>
+<div class="contact-box"><h3>WhatsApp</h3><p>Contact me directly for project discussions.</p><a href="https://wa.me/" target="_blank">WhatsApp ↗</a></div>
+<div class="contact-box"><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/in/luqman-sayl-328533459/" target="_blank">Connect with me ↗</a></p></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Luqman Sayl. All rights reserved.</p>
+<p>Designed & Developed with care.</p>
+</footer>
+</body>
+</html>
