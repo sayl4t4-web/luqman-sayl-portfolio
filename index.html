@@ -4,173 +4,647 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Luqman Sayl - Freelance Web Developer creating modern, responsive business websites.">
-<title>Luqman Sayl | Web Developer</title>
+<meta name="description" content="Luqman Sayl - Professional Freelance Web Developer. Modern websites for businesses worldwide.">
+<meta name="theme-color" content="#080d19">
+<title>Luqman Sayl | Freelance Web Developer</title>
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#080d19;color:#fff;line-height:1.7}
+body{
+font-family:Arial,sans-serif;background:#080d19;color:#fff;
+line-height:1.7;overflow-x:hidden
+}
 a{text-decoration:none;color:inherit}
 .container{width:90%;max-width:1150px;margin:auto}
-header{position:sticky;top:0;background:#080d19ee;backdrop-filter:blur(12px);z-index:10;border-bottom:1px solid #ffffff14}
-nav{height:75px;display:flex;align-items:center;justify-content:space-between}
+header{
+position:sticky;top:0;background:#080d19ed;
+backdrop-filter:blur(15px);z-index:20;
+border-bottom:1px solid #ffffff16
+}
+nav{
+min-height:75px;display:flex;align-items:center;
+justify-content:space-between;gap:20px
+}
 .logo{font-size:23px;font-weight:bold;color:#62a8ff}
-nav ul{display:flex;gap:24px;list-style:none}
+nav ul{display:flex;gap:22px;list-style:none;align-items:center}
 nav a:hover{color:#62a8ff}
-.hero{min-height:620px;display:flex;align-items:center;background:radial-gradient(circle at 80% 30%,#123b7055,transparent 35%)}
-.hero-content{max-width:750px;padding:90px 0}
+.language-select{
+background:#14233a;color:white;border:1px solid #385276;
+padding:10px 13px;border-radius:8px;font-size:14px
+}
+.hero{
+min-height:650px;display:flex;align-items:center;
+background:
+radial-gradient(circle at 80% 25%,#1454a355,transparent 35%),
+radial-gradient(circle at 15% 80%,#173a6540,transparent 35%)
+}
+.hero-content{max-width:780px;padding:100px 0}
 .tag{color:#69aaff;letter-spacing:2px;font-size:13px;font-weight:bold}
-h1{font-size:clamp(42px,7vw,76px);line-height:1.12;margin:22px 0}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.15;margin:22px 0}
 h1 span{color:#62a8ff}
-.hero p{color:#aab7cb;font-size:18px;max-width:650px}
-.actions{display:flex;gap:15px;margin-top:30px;flex-wrap:wrap}
-.btn{padding:13px 25px;border-radius:8px;background:#3989f7;font-weight:bold;display:inline-block}
+.hero p{color:#b0bfd4;font-size:18px;max-width:650px}
+.actions{display:flex;gap:15px;margin-top:32px;flex-wrap:wrap}
+.btn{
+padding:13px 25px;border-radius:9px;background:#3989f7;
+font-weight:bold;display:inline-block;transition:.25s
+}
+.btn:hover{transform:translateY(-3px);background:#2374df}
 .btn.secondary{background:transparent;border:1px solid #52647d}
 section{padding:90px 0}
 .section-title{text-align:center;font-size:36px;margin-bottom:12px}
 .section-desc{text-align:center;color:#9eabc0;margin-bottom:45px}
-.about-grid,.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.panel,.service,.project,.contact-box{background:#111b2c;border:1px solid #263650;border-radius:15px;padding:28px}
+.about-grid,.contact-grid{
+display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center
+}
+.panel,.service,.contact-box{
+background:#111b2c;border:1px solid #263650;border-radius:16px;padding:28px
+}
 .panel p,.service p,.project p,.contact-box p{color:#aab7cb}
+.panel p{margin-top:12px}
 .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.skills span{background:#1c3150;padding:7px 13px;border-radius:20px;color:#a9d0ff;font-size:13px}
-.services-grid,.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skills span{
+background:#1c3150;padding:7px 13px;border-radius:20px;
+color:#a9d0ff;font-size:13px
+}
+.services-grid,.projects-grid{
+display:grid;grid-template-columns:repeat(3,1fr);gap:20px
+}
+.service{transition:.3s}
+.service:hover,.project:hover{
+transform:translateY(-7px);border-color:#3989f7
+}
 .service h3,.project h3{margin:12px 0}
-.service .symbol{font-size:30px;color:#65aaff}
-.project{padding:0;overflow:hidden}
-.project-image{height:170px;background:linear-gradient(135deg,#123b70,#2879b9);display:grid;place-items:center;font-size:35px;font-weight:bold;color:white}
-.project-content{padding:22px}
+.symbol{font-size:32px;color:#65aaff}
+.project{
+background:#111b2c;border:1px solid #263650;
+border-radius:15px;overflow:hidden;transition:.3s
+}
+.project-image{
+height:180px;display:grid;place-items:center;
+font-size:25px;font-weight:bold;
+background:linear-gradient(135deg,#123b70,#2879b9)
+}
+.project-content{padding:23px}
 .project a{color:#70b1ff;display:inline-block;margin-top:12px}
 .contact-box{margin-bottom:15px}
-.contact-box a{color:#72b5ff}
-footer{text-align:center;padding:30px;color:#8292aa;border-top:1px solid #263650}
+.contact-box a{color:#72b5ff;overflow-wrap:anywhere}
+.contact-box h3{margin-bottom:5px}
+footer{
+text-align:center;padding:30px;color:#8292aa;
+border-top:1px solid #263650
+}
+.whatsapp-float{
+position:fixed;bottom:22px;right:20px;z-index:15;
+background:#20c76a;color:white;padding:13px 19px;
+border-radius:40px;font-weight:bold;
+box-shadow:0 5px 25px #0008
+}
+.overlay{
+position:fixed;inset:0;background:#060b16f7;
+z-index:100;display:flex;align-items:center;
+justify-content:center;padding:20px;
+}
+.welcome-card{
+width:100%;max-width:650px;background:#111d31;
+border:1px solid #304866;border-radius:22px;
+padding:35px;text-align:center;
+box-shadow:0 20px 80px #0009
+}
+.welcome-card h2{font-size:30px;margin-bottom:8px}
+.welcome-card p{color:#aab7cb;margin-bottom:25px}
+.language-grid{
+display:grid;grid-template-columns:repeat(3,1fr);gap:12px
+}
+.language-option{
+background:#192a43;border:1px solid #344b69;
+color:white;border-radius:12px;padding:14px 7px;
+font-size:15px;cursor:pointer;transition:.2s
+}
+.language-option:hover{
+background:#24518a;border-color:#62a8ff;transform:translateY(-2px)
+}
+.language-option span{display:block;font-size:24px;margin-bottom:5px}
+[dir="rtl"]{text-align:right}
+[dir="rtl"] nav ul{direction:rtl}
+[dir="rtl"] .whatsapp-float{right:auto;left:20px}
+[dir="rtl"] .hero-content{margin-right:0}
+[dir="rtl"] .skills{direction:rtl}
 @media(max-width:750px){
-nav{height:auto;padding:18px 0;align-items:flex-start;gap:15px;flex-direction:column}
-nav ul{gap:14px;flex-wrap:wrap;font-size:13px}
+nav{padding:15px 0;flex-wrap:wrap}
+nav ul{gap:12px;flex-wrap:wrap;font-size:13px}
+.language-select{padding:8px}
 .hero{min-height:550px}
 section{padding:65px 0}
 .about-grid,.contact-grid,.services-grid,.projects-grid{grid-template-columns:1fr}
 .section-title{font-size:29px}
+.welcome-card{padding:24px 15px}
+.language-grid{grid-template-columns:repeat(2,1fr)}
 }
 </style>
 </head>
+
 <body>
-<header>
-<div class="container">
-<nav>
-<a class="logo" href="#home">Luqman Sayl.</a>
-<ul>
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#services">Services</a></li>
-<li><a href="#projects">Projects</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
-</nav>
+
+<!-- LANGUAGE WELCOME SCREEN -->
+<div class="overlay" id="welcome">
+ <div class="welcome-card">
+  <h2 id="welcomeTitle">Welcome to Luqman Sayl</h2>
+  <p id="welcomeSubtitle">Choose your preferred language to continue</p>
+  <div class="language-grid" id="languageGrid"></div>
+ </div>
 </div>
+
+<header>
+ <div class="container">
+  <nav>
+   <a class="logo" href="#home">Luqman Sayl.</a>
+   <ul>
+    <li><a href="#home" data-i="home">Home</a></li>
+    <li><a href="#about" data-i="about">About</a></li>
+    <li><a href="#services" data-i="services">Services</a></li>
+    <li><a href="#projects" data-i="projects">Projects</a></li>
+    <li><a href="#contact" data-i="contact">Contact</a></li>
+   </ul>
+   <select class="language-select" id="languageSelect" aria-label="Choose language"></select>
+  </nav>
+ </div>
 </header>
 
 <main>
 <section class="hero" id="home">
-<div class="container">
-<div class="hero-content">
-<div class="tag">FREELANCE WEB DEVELOPER</div>
-<h1>Building Modern<br>Websites for <span>Your Business.</span></h1>
-<p>I create professional, responsive and user-friendly websites that help businesses build a strong online presence.</p>
-<div class="actions">
-<a class="btn" href="#contact">Let's Work Together</a>
-<a class="btn secondary" href="#projects">View My Work</a>
-</div>
-</div>
-</div>
+ <div class="container">
+  <div class="hero-content">
+   <div class="tag" data-i="tag">FREELANCE WEB DEVELOPER</div>
+   <h1><span data-i="hero1">Building Modern Websites</span><br><span data-i="hero2">for Your Business.</span></h1>
+   <p data-i="heroText">I create professional, responsive and user-friendly websites that help businesses build a strong online presence.</p>
+   <div class="actions">
+    <a class="btn" href="#contact" data-i="work">Let's Work Together</a>
+    <a class="btn secondary" href="#projects" data-i="view">View My Work</a>
+   </div>
+  </div>
+ </div>
 </section>
 
 <section id="about">
-<div class="container">
-<h2 class="section-title">About Me</h2>
-<p class="section-desc">A little introduction about my work</p>
-<div class="about-grid">
-<div class="panel">
-<h3>Hello, I'm Luqman Sayl.</h3>
-<p>I am a freelance web developer focused on building modern business websites and digital experiences. I enjoy turning ideas into clean, functional and responsive websites.</p>
-<p style="margin-top:15px">My goal is to help businesses and individuals present their services professionally online.</p>
-</div>
-<div class="panel">
-<h3>My Skills</h3>
-<div class="skills">
-<span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span><span>GitHub</span><span>Supabase</span><span>Web Design</span>
-</div>
-</div>
-</div>
-</div>
+ <div class="container">
+  <h2 class="section-title" data-i="aboutTitle">About Me</h2>
+  <p class="section-desc" data-i="aboutDesc">A little introduction about my work</p>
+  <div class="about-grid">
+   <div class="panel">
+    <h3 data-i="hello">Hello, I'm Luqman Sayl.</h3>
+    <p data-i="aboutText">I am a freelance web developer focused on building modern business websites and digital experiences. I enjoy turning ideas into clean, functional and responsive websites.</p>
+    <p data-i="aboutText2">My goal is to help businesses and individuals present their services professionally online.</p>
+   </div>
+   <div class="panel">
+    <h3 data-i="skills">My Skills</h3>
+    <div class="skills">
+     <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+     <span>Responsive Design</span><span>GitHub</span>
+     <span>Supabase</span><span>Web Design</span>
+    </div>
+   </div>
+  </div>
+ </div>
 </section>
 
 <section id="services">
-<div class="container">
-<h2 class="section-title">My Services</h2>
-<p class="section-desc">Professional solutions for your business</p>
-<div class="services-grid">
-<div class="service"><div class="symbol">✦</div><h3>Business Websites</h3><p>Modern websites that introduce your business and services to the world.</p></div>
-<div class="service"><div class="symbol">▣</div><h3>Landing Pages</h3><p>Beautiful landing pages designed to present your products and attract customers.</p></div>
-<div class="service"><div class="symbol">◈</div><h3>Responsive Design</h3><p>Websites that look and work smoothly on phones, tablets and computers.</p></div>
-</div>
-</div>
+ <div class="container">
+  <h2 class="section-title" data-i="servicesTitle">My Services</h2>
+  <p class="section-desc" data-i="servicesDesc">Professional solutions for your business</p>
+  <div class="services-grid">
+   <div class="service">
+    <div class="symbol">✦</div>
+    <h3 data-i="business">Business Websites</h3>
+    <p data-i="businessText">Modern websites that introduce your business and services to the world.</p>
+   </div>
+   <div class="service">
+    <div class="symbol">▣</div>
+    <h3 data-i="landing">Landing Pages</h3>
+    <p data-i="landingText">Beautiful landing pages designed to present your products and attract customers.</p>
+   </div>
+   <div class="service">
+    <div class="symbol">◈</div>
+    <h3 data-i="responsive">Responsive Design</h3>
+    <p data-i="responsiveText">Websites that look and work smoothly on phones, tablets and computers.</p>
+   </div>
+  </div>
+ </div>
 </section>
 
 <section id="projects">
-<div class="container">
-<h2 class="section-title">My Projects</h2>
-<p class="section-desc">Some of my web development work</p>
-<div class="projects-grid">
-<div class="project">
-<div class="project-image">Roshan Academy</div>
-<div class="project-content">
-<h3>Roshan Academy</h3>
-<p>An online learning platform supporting Pashto and English education.</p>
-<a href="https://academy.sayl4t4.workers.dev/" target="_blank">Visit Project ↗</a>
-</div>
-</div>
-<div class="project">
-<div class="project-image">Web Design</div>
-<div class="project-content">
-<h3>Business Websites</h3>
-<p>Professional web design concepts for businesses and individuals.</p>
-</div>
-</div>
-<div class="project">
-<div class="project-image">Your Project</div>
-<div class="project-content">
-<h3>Let's Build Together</h3>
-<p>Have an idea? Let's turn it into a professional website.</p>
-<a href="#contact">Start a Project ↗</a>
-</div>
-</div>
-</div>
-</div>
+ <div class="container">
+  <h2 class="section-title" data-i="projectsTitle">My Projects</h2>
+  <p class="section-desc" data-i="projectsDesc">Some of my web development work</p>
+  <div class="projects-grid">
+   <div class="project">
+    <div class="project-image">Roshan Academy</div>
+    <div class="project-content">
+     <h3 data-i="roshan">Roshan Academy</h3>
+     <p data-i="roshanText">An online learning platform supporting Pashto and English education.</p>
+     <a href="https://academy.sayl4t4.workers.dev/" target="_blank" rel="noopener" data-i="visit">Visit Project ↗</a>
+    </div>
+   </div>
+   <div class="project">
+    <div class="project-image">Web Design</div>
+    <div class="project-content">
+     <h3 data-i="business">Business Websites</h3>
+     <p data-i="conceptText">Professional web design concepts for businesses and individuals.</p>
+    </div>
+   </div>
+   <div class="project">
+    <div class="project-image">Your Project</div>
+    <div class="project-content">
+     <h3 data-i="build">Let's Build Together</h3>
+     <p data-i="ideaText">Have an idea? Let's turn it into a professional website.</p>
+     <a href="#contact" data-i="start">Start a Project ↗</a>
+    </div>
+   </div>
+  </div>
+ </div>
 </section>
 
 <section id="contact">
-<div class="container">
-<h2 class="section-title">Let's Work Together</h2>
-<p class="section-desc">Have a project in mind? Get in touch.</p>
-<div class="contact-grid">
-<div>
-<h3 style="font-size:27px;margin-bottom:15px">Let's build something great.</h3>
-<p style="color:#aab7cb">I'm open to freelance projects and remote opportunities worldwide.</p>
-</div>
-<div>
-<div class="contact-box"><h3>Email</h3><p><a href="mailto:luqmansayl58@gmail.com">luqmansayl58@gmail.com</a></p></div>
-<div class="contact-box"><h3>WhatsApp</h3><p>Contact me directly for project discussions.</p><a href="https://wa.me/" target="_blank">WhatsApp ↗</a></div>
-<div class="contact-box"><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/in/luqman-sayl-328533459/" target="_blank">Connect with me ↗</a></p></div>
-</div>
-</div>
-</div>
+ <div class="container">
+  <h2 class="section-title" data-i="contactTitle">Let's Work Together</h2>
+  <p class="section-desc" data-i="contactDesc">Have a project in mind? Get in touch.</p>
+  <div class="contact-grid">
+   <div>
+    <h3 style="font-size:27px;margin-bottom:15px" data-i="great">Let's build something great.</h3>
+    <p style="color:#aab7cb" data-i="openText">I'm open to freelance projects and remote opportunities worldwide.</p>
+   </div>
+   <div>
+    <div class="contact-box">
+     <h3 data-i="email">Email</h3>
+     <p><a href="mailto:luqmansayl58@gmail.com">luqmansayl58@gmail.com</a></p>
+    </div>
+    <div class="contact-box">
+     <h3>WhatsApp</h3>
+     <p data-i="whatsappText">Contact me directly for project discussions.</p>
+     <a href="https://wa.me/93774514590" target="_blank" rel="noopener" data-i="whatsappLink">Chat on WhatsApp ↗</a>
+    </div>
+    <div class="contact-box">
+     <h3>LinkedIn</h3>
+     <p><a href="https://www.linkedin.com/in/luqman-sayl-328533459/" target="_blank" rel="noopener" data-i="linkedin">Connect with me ↗</a></p>
+    </div>
+   </div>
+  </div>
+ </div>
 </section>
 </main>
 
 <footer>
-<p>© 2026 Luqman Sayl. All rights reserved.</p>
-<p>Designed & Developed with care.</p>
+ <p>© 2026 Luqman Sayl. <span data-i="rights">All rights reserved.</span></p>
+ <p data-i="footer">Designed & Developed with care.</p>
 </footer>
+
+<a class="whatsapp-float" href="https://wa.me/93774514590" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+const languages = [
+ {id:"en",name:"English",flag:"🇬🇧",dir:"ltr"},
+ {id:"ps",name:"پښتو",flag:"🇦🇫",dir:"rtl"},
+ {id:"fa",name:"دری",flag:"🇦🇫",dir:"rtl"},
+ {id:"ar",name:"العربية",flag:"🇸🇦",dir:"rtl"},
+ {id:"ur",name:"اردو",flag:"🇵🇰",dir:"rtl"},
+ {id:"hi",name:"हिन्दी",flag:"🇮🇳",dir:"ltr"},
+ {id:"zh",name:"中文",flag:"🇨🇳",dir:"ltr"},
+ {id:"ja",name:"日本語",flag:"🇯🇵",dir:"ltr"},
+ {id:"ko",name:"한국어",flag:"🇰🇷",dir:"ltr"},
+ {id:"fr",name:"Français",flag:"🇫🇷",dir:"ltr"},
+ {id:"es",name:"Español",flag:"🇪🇸",dir:"ltr"},
+ {id:"de",name:"Deutsch",flag:"🇩🇪",dir:"ltr"}
+];
+
+const translations = {
+en:{
+home:"Home",about:"About",services:"Services",projects:"Projects",contact:"Contact",
+tag:"FREELANCE WEB DEVELOPER",hero1:"Building Modern Websites",hero2:"for Your Business.",
+heroText:"I create professional, responsive and user-friendly websites that help businesses build a strong online presence.",
+work:"Let's Work Together",view:"View My Work",
+aboutTitle:"About Me",aboutDesc:"A little introduction about my work",
+hello:"Hello, I'm Luqman Sayl.",
+aboutText:"I am a freelance web developer focused on building modern business websites and digital experiences. I enjoy turning ideas into clean, functional and responsive websites.",
+aboutText2:"My goal is to help businesses and individuals present their services professionally online.",
+skills:"My Skills",servicesTitle:"My Services",servicesDesc:"Professional solutions for your business",
+business:"Business Websites",businessText:"Modern websites that introduce your business and services to the world.",
+landing:"Landing Pages",landingText:"Beautiful landing pages designed to present your products and attract customers.",
+responsive:"Responsive Design",responsiveText:"Websites that look and work smoothly on phones, tablets and computers.",
+projectsTitle:"My Projects",projectsDesc:"Some of my web development work",roshan:"Roshan Academy",
+roshanText:"An online learning platform supporting Pashto and English education.",
+visit:"Visit Project ↗",conceptText:"Professional web design concepts for businesses and individuals.",
+build:"Let's Build Together",ideaText:"Have an idea? Let's turn it into a professional website.",
+start:"Start a Project ↗",contactTitle:"Let's Work Together",contactDesc:"Have a project in mind? Get in touch.",
+great:"Let's build something great.",openText:"I'm open to freelance projects and remote opportunities worldwide.",
+email:"Email",whatsappText:"Contact me directly for project discussions.",
+whatsappLink:"Chat on WhatsApp ↗",linkedin:"Connect with me ↗",rights:"All rights reserved.",
+footer:"Designed & Developed with care."
+},
+ps:{
+home:"کور",about:"زما په اړه",services:"خدمتونه",projects:"پروژې",contact:"اړیکه",
+tag:"فریلانس ویب ډیولپر",hero1:"ستاسو د کاروبار لپاره",hero2:"عصري ویب‌سایټونه جوړوم.",
+heroText:"زه مسلکي، ښکلي او د موبایل لپاره مناسب ویب‌سایټونه جوړوم، څو کاروبارونه خپل آنلاین حضور پیاوړی کړي.",
+work:"راځئ یوځای کار وکړو",view:"زما کارونه وګورئ",
+aboutTitle:"زما په اړه",aboutDesc:"زما د کارونو لنډه پېژندنه",
+hello:"سلام، زه لقمان سائل یم.",
+aboutText:"زه یو فریلانس ویب ډیولپر یم چې د کاروبارونو لپاره عصري ویب‌سایټونه او ډیجیټلي تجربې جوړوم. زما موخه دا ده چې نظریې په ښکلو او ګټورو ویب‌سایټونو بدلې کړم.",
+aboutText2:"زما هدف د کاروبارونو او خلکو سره مرسته ده، څو خپل خدمتونه په مسلکي ډول آنلاین وړاندې کړي.",
+skills:"زما مهارتونه",servicesTitle:"زما خدمتونه",servicesDesc:"ستاسو د کاروبار لپاره مسلکي حللارې",
+business:"د کاروبار ویب‌سایټونه",businessText:"عصري ویب‌سایټونه چې ستاسو کاروبار او خدمتونه نړۍ ته معرفي کوي.",
+landing:"د ځانګړو اعلانونو پاڼې",landingText:"ښکلې پاڼې چې ستاسو محصولات معرفي کوي او مشتریان جذبوي.",
+responsive:"ځواب ویونکی ډیزاین",responsiveText:"ویب‌سایټونه چې په موبایل، ټابلیټ او کمپیوټر کې ښه ښکاري.",
+projectsTitle:"زما پروژې",projectsDesc:"زما د ویب جوړولو ځینې کارونه",roshan:"روښانه اکاډمي",
+roshanText:"د پښتو او انګلیسي زده‌کړو لپاره آنلاین تعلیمي پلاتفورم.",
+visit:"پروژه وګورئ ↗",conceptText:"د کاروبارونو او اشخاصو لپاره مسلکي ډیزاینونه.",
+build:"راځئ یوځای یې جوړ کړو",ideaText:"کومه نظریه لرئ؟ راځئ په مسلکي ویب‌سایټ یې بدله کړو.",
+start:"پروژه پیل کړئ ↗",contactTitle:"راځئ یوځای کار وکړو",contactDesc:"پروژه لرئ؟ له ما سره اړیکه ونیسئ.",
+great:"راځئ یو ښکلی کار جوړ کړو.",openText:"زه د نړۍ له هر ځای څخه د فریلانس پروژو او لرې کار لپاره چمتو یم.",
+email:"برېښنالیک",whatsappText:"د پروژې د خبرو لپاره مستقیمه اړیکه راسره ونیسئ.",
+whatsappLink:"په واټساپ اړیکه ونیسئ ↗",linkedin:"له ما سره وصل شئ ↗",rights:"ټول حقوق خوندي دي.",
+footer:"په مینه ډیزاین او جوړ شوی."
+},
+fa:{
+home:"خانه",about:"درباره من",services:"خدمات",projects:"پروژه‌ها",contact:"تماس",
+tag:"توسعه‌دهنده وب مستقل",hero1:"ساخت وب‌سایت‌های مدرن",hero2:"برای کسب‌وکار شما.",
+heroText:"من وب‌سایت‌های حرفه‌ای، واکنش‌گرا و آسان برای استفاده می‌سازم تا حضور آنلاین کسب‌وکارها تقویت شود.",
+work:"بیایید همکاری کنیم",view:"مشاهده کارهای من",
+aboutTitle:"درباره من",aboutDesc:"معرفی کوتاهی از کارهای من",
+hello:"سلام، من لقمان سائل هستم.",
+aboutText:"من توسعه‌دهنده مستقل وب هستم و روی ساخت وب‌سایت‌های مدرن تجاری تمرکز دارم.",
+aboutText2:"هدف من کمک به کسب‌وکارها و افراد برای معرفی حرفه‌ای خدمات‌شان در اینترنت است.",
+skills:"مهارت‌های من",servicesTitle:"خدمات من",servicesDesc:"راهکارهای حرفه‌ای برای کسب‌وکار شما",
+business:"وب‌سایت تجاری",businessText:"وب‌سایت‌های مدرن برای معرفی کسب‌وکار و خدمات شما.",
+landing:"صفحات فرود",landingText:"صفحات زیبا برای معرفی محصولات و جذب مشتری.",
+responsive:"طراحی واکنش‌گرا",responsiveText:"وب‌سایت‌هایی مناسب موبایل، تبلت و کمپیوتر.",
+projectsTitle:"پروژه‌های من",projectsDesc:"برخی از کارهای توسعه وب من",roshan:"آکادمی روشن",
+roshanText:"پلتفرم آموزش آنلاین به زبان‌های پشتو و انگلیسی.",
+visit:"مشاهده پروژه ↗",conceptText:"طرح‌های حرفه‌ای وب برای کسب‌وکارها و افراد.",
+build:"بیایید باهم بسازیم",ideaText:"ایده‌ای دارید؟ آن را به یک وب‌سایت حرفه‌ای تبدیل کنیم.",
+start:"شروع پروژه ↗",contactTitle:"بیایید همکاری کنیم",contactDesc:"پروژه‌ای دارید؟ با من تماس بگیرید.",
+great:"بیایید چیز فوق‌العاده‌ای بسازیم.",openText:"برای پروژه‌های مستقل و فرصت‌های کاری از راه دور آماده هستم.",
+email:"ایمیل",whatsappText:"برای گفتگو درباره پروژه مستقیماً با من تماس بگیرید.",
+whatsappLink:"گفتگو در واتساپ ↗",linkedin:"ارتباط با من ↗",rights:"تمام حقوق محفوظ است.",
+footer:"با دقت طراحی و توسعه شده است."
+},
+ar:{
+home:"الرئيسية",about:"من أنا",services:"الخدمات",projects:"المشاريع",contact:"اتصل بي",
+tag:"مطور مواقع مستقل",hero1:"إنشاء مواقع حديثة",hero2:"لأعمالك التجارية.",
+heroText:"أصمم مواقع احترافية ومتجاوبة وسهلة الاستخدام لمساعدة الشركات على تعزيز حضورها عبر الإنترنت.",
+work:"لنعمل معاً",view:"شاهد أعمالي",
+aboutTitle:"من أنا",aboutDesc:"نبذة قصيرة عن عملي",
+hello:"مرحباً، أنا لقمان سائل.",
+aboutText:"أنا مطور مواقع مستقل أركز على إنشاء مواقع حديثة للأعمال والتجارب الرقمية.",
+aboutText2:"هدفي مساعدة الشركات والأفراد على تقديم خدماتهم بشكل احترافي عبر الإنترنت.",
+skills:"مهاراتي",servicesTitle:"خدماتي",servicesDesc:"حلول احترافية لأعمالك",
+business:"مواقع الأعمال",businessText:"مواقع حديثة تقدم أعمالك وخدماتك للعالم.",
+landing:"صفحات الهبوط",landingText:"صفحات جميلة لعرض منتجاتك وجذب العملاء.",
+responsive:"تصميم متجاوب",responsiveText:"مواقع تعمل بشكل ممتاز على الهواتف والأجهزة اللوحية والحواسيب.",
+projectsTitle:"مشاريعي",projectsDesc:"بعض أعمالي في تطوير المواقع",roshan:"أكاديمية روشن",
+roshanText:"منصة تعليمية عبر الإنترنت تدعم التعليم بالبشتو والإنجليزية.",
+visit:"زيارة المشروع ↗",conceptText:"تصاميم مواقع احترافية للشركات والأفراد.",
+build:"لنبنِ معاً",ideaText:"هل لديك فكرة؟ لنحولها إلى موقع احترافي.",
+start:"ابدأ مشروعاً ↗",contactTitle:"لنعمل معاً",contactDesc:"هل لديك مشروع؟ تواصل معي.",
+great:"لنصنع شيئاً رائعاً.",openText:"أنا متاح للمشاريع المستقلة وفرص العمل عن بُعد حول العالم.",
+email:"البريد الإلكتروني",whatsappText:"تواصل معي مباشرة لمناقشة المشاريع.",
+whatsappLink:"تواصل عبر واتساب ↗",linkedin:"تواصل معي ↗",rights:"جميع الحقوق محفوظة.",
+footer:"تم التصميم والتطوير بعناية."
+},
+ur:{
+home:"ہوم",about:"میرے بارے میں",services:"خدمات",projects:"منصوبے",contact:"رابطہ",
+tag:"فری لانس ویب ڈویلپر",hero1:"جدید ویب سائٹس بناتا ہوں",hero2:"آپ کے کاروبار کے لیے۔",
+heroText:"میں پیشہ ورانہ، خوبصورت اور موبائل کے لیے موزوں ویب سائٹس بناتا ہوں تاکہ کاروبار آن لائن ترقی کر سکیں۔",
+work:"آئیے مل کر کام کریں",view:"میرا کام دیکھیں",
+aboutTitle:"میرے بارے میں",aboutDesc:"میرے کام کا مختصر تعارف",
+hello:"السلام علیکم، میں لقمان سائل ہوں۔",
+aboutText:"میں ایک فری لانس ویب ڈویلپر ہوں جو جدید کاروباری ویب سائٹس بنانے پر توجہ دیتا ہوں۔",
+aboutText2:"میرا مقصد کاروباروں اور افراد کو اپنی خدمات آن لائن پیش کرنے میں مدد دینا ہے۔",
+skills:"میری مہارتیں",servicesTitle:"میری خدمات",servicesDesc:"آپ کے کاروبار کے لیے پیشہ ورانہ حل",
+business:"کاروباری ویب سائٹس",businessText:"جدید ویب سائٹس جو آپ کے کاروبار اور خدمات کو دنیا کے سامنے پیش کریں۔",
+landing:"لینڈنگ پیجز",landingText:"خوبصورت صفحات جو مصنوعات پیش کریں اور گاہکوں کو متوجہ کریں۔",
+responsive:"ریسپانسیو ڈیزائن",responsiveText:"ایسی ویب سائٹس جو موبائل، ٹیبلٹ اور کمپیوٹر پر اچھی دکھائی دیں۔",
+projectsTitle:"میرے منصوبے",projectsDesc:"میرے ویب ڈویلپمنٹ کے چند کام",roshan:"روشن اکیڈمی",
+roshanText:"پشتو اور انگریزی تعلیم کے لیے آن لائن تعلیمی پلیٹ فارم۔",
+visit:"منصوبہ دیکھیں ↗",conceptText:"کاروباروں اور افراد کے لیے پیشہ ورانہ ویب ڈیزائن۔",
+build:"آئیے مل کر بنائیں",ideaText:"کوئی خیال ہے؟ اسے پیشہ ورانہ ویب سائٹ بناتے ہیں۔",
+start:"منصوبہ شروع کریں ↗",contactTitle:"آئیے مل کر کام کریں",contactDesc:"کیا آپ کے پاس کوئی منصوبہ ہے؟ رابطہ کریں۔",
+great:"آئیے کچھ بہترین بنائیں۔",openText:"میں دنیا بھر کے فری لانس منصوبوں اور ریموٹ کام کے لیے دستیاب ہوں۔",
+email:"ای میل",whatsappText:"منصوبے پر بات کرنے کے لیے براہ راست رابطہ کریں۔",
+whatsappLink:"واٹس ایپ پر بات کریں ↗",linkedin:"مجھ سے رابطہ کریں ↗",rights:"تمام حقوق محفوظ ہیں۔",
+footer:"محنت سے ڈیزائن اور تیار کیا گیا۔"
+},
+hi:{
+home:"होम",about:"मेरे बारे में",services:"सेवाएँ",projects:"परियोजनाएँ",contact:"संपर्क",
+tag:"फ्रीलांस वेब डेवलपर",hero1:"आधुनिक वेबसाइट बनाता हूँ",hero2:"आपके व्यवसाय के लिए।",
+heroText:"मैं पेशेवर, आकर्षक और मोबाइल-अनुकूल वेबसाइट बनाता हूँ जो व्यवसायों की ऑनलाइन पहचान मजबूत करती हैं।",
+work:"आइए साथ काम करें",view:"मेरा काम देखें",
+aboutTitle:"मेरे बारे में",aboutDesc:"मेरे काम का संक्षिप्त परिचय",
+hello:"नमस्ते, मैं लुकमान सायल हूँ।",
+aboutText:"मैं एक फ्रीलांस वेब डेवलपर हूँ और आधुनिक व्यावसायिक वेबसाइट बनाने पर ध्यान देता हूँ।",
+aboutText2:"मेरा लक्ष्य व्यवसायों और लोगों को अपनी सेवाएँ ऑनलाइन पेश करने में मदद करना है।",
+skills:"मेरे कौशल",servicesTitle:"मेरी सेवाएँ",servicesDesc:"आपके व्यवसाय के लिए पेशेवर समाधान",
+business:"व्यावसायिक वेबसाइट",businessText:"आधुनिक वेबसाइट जो आपके व्यवसाय और सेवाओं को दुनिया तक पहुँचाती हैं।",
+landing:"लैंडिंग पेज",landingText:"उत्पाद दिखाने और ग्राहकों को आकर्षित करने वाले सुंदर पेज।",
+responsive:"रेस्पॉन्सिव डिज़ाइन",responsiveText:"मोबाइल, टैबलेट और कंप्यूटर पर अच्छी दिखने वाली वेबसाइट।",
+projectsTitle:"मेरी परियोजनाएँ",projectsDesc:"मेरे वेब विकास के कुछ काम",roshan:"रोशन अकादमी",
+roshanText:"पश्तो और अंग्रेज़ी शिक्षा के लिए ऑनलाइन शिक्षण मंच।",
+visit:"परियोजना देखें ↗",conceptText:"व्यवसायों और व्यक्तियों के लिए पेशेवर वेब डिज़ाइन।",
+build:"आइए साथ बनाएँ",ideaText:"कोई विचार है? उसे पेशेवर वेबसाइट में बदलते हैं।",
+start:"परियोजना शुरू करें ↗",contactTitle:"आइए साथ काम करें",contactDesc:"क्या आपके पास कोई परियोजना है? संपर्क करें।",
+great:"आइए कुछ शानदार बनाएँ।",openText:"मैं दुनिया भर के फ्रीलांस प्रोजेक्ट और रिमोट अवसरों के लिए उपलब्ध हूँ।",
+email:"ईमेल",whatsappText:"परियोजना पर चर्चा के लिए सीधे संपर्क करें।",
+whatsappLink:"व्हाट्सएप पर बात करें ↗",linkedin:"मुझसे जुड़ें ↗",rights:"सभी अधिकार सुरक्षित।",
+footer:"ध्यान से डिज़ाइन और विकसित किया गया।"
+},
+zh:{
+home:"首页",about:"关于我",services:"服务",projects:"项目",contact:"联系",
+tag:"自由职业网页开发者",hero1:"打造现代网站",hero2:"助力您的业务。",
+heroText:"我创建专业、响应式且易于使用的网站，帮助企业建立强大的线上形象。",
+work:"一起合作",view:"查看我的作品",
+aboutTitle:"关于我",aboutDesc:"我的工作简介",
+hello:"你好，我是 Luqman Sayl。",
+aboutText:"我是一名自由职业网页开发者，专注于现代商业网站和数字体验。",
+aboutText2:"我的目标是帮助企业和个人在线专业地展示他们的服务。",
+skills:"我的技能",servicesTitle:"我的服务",servicesDesc:"为您的业务提供专业解决方案",
+business:"商业网站",businessText:"向世界展示您的企业和服务的现代网站。",
+landing:"营销落地页",landingText:"展示产品并吸引客户的精美页面。",
+responsive:"响应式设计",responsiveText:"在手机、平板和电脑上都能良好运行的网站。",
+projectsTitle:"我的项目",projectsDesc:"我的部分网页开发作品",roshan:"Roshan Academy",
+roshanText:"支持普什图语和英语教育的在线学习平台。",
+visit:"访问项目 ↗",conceptText:"为企业和个人设计的专业网站。",
+build:"让我们一起打造",ideaText:"有想法吗？让我们把它变成专业网站。",
+start:"开始项目 ↗",contactTitle:"期待合作",contactDesc:"有项目想法？欢迎联系我。",
+great:"让我们创造精彩。",openText:"我欢迎来自世界各地的自由职业项目和远程工作机会。",
+email:"电子邮件",whatsappText:"欢迎直接联系我讨论项目。",
+whatsappLink:"通过 WhatsApp 联系 ↗",linkedin:"在 LinkedIn 联系我 ↗",rights:"版权所有。",
+footer:"用心设计与开发。"
+},
+ja:{
+home:"ホーム",about:"私について",services:"サービス",projects:"制作実績",contact:"お問い合わせ",
+tag:"フリーランスウェブ開発者",hero1:"最新のウェブサイトを制作",hero2:"あなたのビジネスのために。",
+heroText:"ビジネスのオンラインでの存在感を高める、プロフェッショナルで使いやすいウェブサイトを制作します。",
+work:"一緒に仕事をしましょう",view:"制作実績を見る",
+aboutTitle:"私について",aboutDesc:"私の仕事の紹介",
+hello:"こんにちは、Luqman Saylです。",
+aboutText:"私は現代的なビジネスウェブサイトの制作を専門とするフリーランス開発者です。",
+aboutText2:"企業や個人がオンラインでサービスをプロらしく紹介できるよう支援します。",
+skills:"スキル",servicesTitle:"サービス",servicesDesc:"ビジネスのためのプロフェッショナルなソリューション",
+business:"ビジネスウェブサイト",businessText:"ビジネスやサービスを世界に紹介する最新のウェブサイト。",
+landing:"ランディングページ",landingText:"商品を紹介し、お客様を引き付ける美しいページ。",
+responsive:"レスポンシブデザイン",responsiveText:"スマートフォン、タブレット、パソコンに対応したサイト。",
+projectsTitle:"制作実績",projectsDesc:"ウェブ開発の作品",roshan:"Roshan Academy",
+roshanText:"パシュトー語と英語の教育を支援するオンライン学習プラットフォーム。",
+visit:"プロジェクトを見る ↗",conceptText:"企業や個人向けのプロフェッショナルなウェブデザイン。",
+build:"一緒に作りましょう",ideaText:"アイデアがありますか？プロのウェブサイトにしましょう。",
+start:"プロジェクトを開始 ↗",contactTitle:"一緒に仕事をしましょう",contactDesc:"プロジェクトについてお気軽にご連絡ください。",
+great:"素晴らしいものを作りましょう。",openText:"世界中のフリーランス案件やリモートワークに対応しています。",
+email:"メール",whatsappText:"プロジェクトについて直接お問い合わせください。",
+whatsappLink:"WhatsAppで連絡 ↗",linkedin:"LinkedInでつながる ↗",rights:"無断転載を禁じます。",
+footer:"心を込めてデザイン・開発しました。"
+},
+ko:{
+home:"홈",about:"소개",services:"서비스",projects:"프로젝트",contact:"연락처",
+tag:"프리랜서 웹 개발자",hero1:"현대적인 웹사이트 제작",hero2:"귀하의 비즈니스를 위해.",
+heroText:"기업의 온라인 입지를 강화하는 전문적이고 반응형이며 사용하기 쉬운 웹사이트를 만듭니다.",
+work:"함께 일해요",view:"작업 보기",
+aboutTitle:"소개",aboutDesc:"제 작업에 대한 간단한 소개",
+hello:"안녕하세요, Luqman Sayl입니다.",
+aboutText:"저는 현대적인 비즈니스 웹사이트 제작에 집중하는 프리랜서 웹 개발자입니다.",
+aboutText2:"기업과 개인이 온라인에서 서비스를 전문적으로 소개하도록 돕는 것이 목표입니다.",
+skills:"기술",servicesTitle:"서비스",servicesDesc:"비즈니스를 위한 전문 솔루션",
+business:"비즈니스 웹사이트",businessText:"귀하의 비즈니스와 서비스를 전 세계에 소개하는 웹사이트.",
+landing:"랜딩 페이지",landingText:"제품을 소개하고 고객을 유치하는 아름다운 페이지.",
+responsive:"반응형 디자인",responsiveText:"휴대폰, 태블릿, 컴퓨터에서 잘 작동하는 웹사이트.",
+projectsTitle:"프로젝트",projectsDesc:"웹 개발 작업",roshan:"Roshan Academy",
+roshanText:"파슈토어와 영어 교육을 지원하는 온라인 학습 플랫폼.",
+visit:"프로젝트 방문 ↗",conceptText:"기업과 개인을 위한 전문 웹 디자인.",
+build:"함께 만들어 봅시다",ideaText:"아이디어가 있나요? 전문적인 웹사이트로 만들어 봅시다.",
+start:"프로젝트 시작 ↗",contactTitle:"함께 일해요",contactDesc:"프로젝트가 있으신가요? 연락해 주세요.",
+great:"멋진 것을 함께 만듭시다.",openText:"전 세계 프리랜서 프로젝트와 원격 근무 기회를 환영합니다.",
+email:"이메일",whatsappText:"프로젝트에 대해 직접 문의해 주세요.",
+whatsappLink:"WhatsApp으로 문의 ↗",linkedin:"LinkedIn 연결 ↗",rights:"모든 권리 보유.",
+footer:"정성을 다해 디자인하고 개발했습니다."
+},
+fr:{
+home:"Accueil",about:"À propos",services:"Services",projects:"Projets",contact:"Contact",
+tag:"DÉVELOPPEUR WEB INDÉPENDANT",hero1:"Création de sites web modernes",hero2:"pour votre entreprise.",
+heroText:"Je crée des sites professionnels, adaptatifs et faciles à utiliser pour renforcer la présence en ligne des entreprises.",
+work:"Travaillons ensemble",view:"Voir mes projets",
+aboutTitle:"À propos de moi",aboutDesc:"Une brève présentation de mon travail",
+hello:"Bonjour, je suis Luqman Sayl.",
+aboutText:"Je suis développeur web indépendant spécialisé dans la création de sites web modernes pour les entreprises.",
+aboutText2:"Mon objectif est d'aider les entreprises et les particuliers à présenter leurs services en ligne de manière professionnelle.",
+skills:"Mes compétences",servicesTitle:"Mes services",servicesDesc:"Des solutions professionnelles pour votre entreprise",
+business:"Sites web professionnels",businessText:"Des sites modernes pour présenter votre entreprise et vos services au monde.",
+landing:"Pages d'atterrissage",landingText:"De belles pages pour présenter vos produits et attirer des clients.",
+responsive:"Design adaptatif",responsiveText:"Des sites adaptés aux téléphones, tablettes et ordinateurs.",
+projectsTitle:"Mes projets",projectsDesc:"Quelques réalisations web",roshan:"Roshan Academy",
+roshanText:"Une plateforme d'apprentissage en ligne en pachto et en anglais.",
+visit:"Voir le projet ↗",conceptText:"Des concepts de sites web professionnels pour les entreprises et les particuliers.",
+build:"Construisons ensemble",ideaText:"Vous avez une idée ? Transformons-la en site web professionnel.",
+start:"Démarrer un projet ↗",contactTitle:"Travaillons ensemble",contactDesc:"Un projet en tête ? Contactez-moi.",
+great:"Créons quelque chose de formidable.",openText:"Je suis disponible pour des projets indépendants et des opportunités à distance dans le monde entier.",
+email:"E-mail",whatsappText:"Contactez-moi directement pour discuter de votre projet.",
+whatsappLink:"Discuter sur WhatsApp ↗",linkedin:"Me contacter sur LinkedIn ↗",rights:"Tous droits réservés.",
+footer:"Conçu et développé avec soin."
+},
+es:{
+home:"Inicio",about:"Sobre mí",services:"Servicios",projects:"Proyectos",contact:"Contacto",
+tag:"DESARROLLADOR WEB FREELANCE",hero1:"Creando sitios web modernos",hero2:"para tu negocio.",
+heroText:"Creo sitios web profesionales, adaptables y fáciles de usar para ayudar a las empresas a fortalecer su presencia en línea.",
+work:"Trabajemos juntos",view:"Ver mi trabajo",
+aboutTitle:"Sobre mí",aboutDesc:"Una breve presentación de mi trabajo",
+hello:"Hola, soy Luqman Sayl.",
+aboutText:"Soy desarrollador web freelance especializado en crear sitios web modernos para empresas.",
+aboutText2:"Mi objetivo es ayudar a empresas y personas a presentar sus servicios profesionalmente en internet.",
+skills:"Mis habilidades",servicesTitle:"Mis servicios",servicesDesc:"Soluciones profesionales para tu negocio",
+business:"Sitios web para empresas",businessText:"Sitios modernos que presentan tu negocio y servicios al mundo.",
+landing:"Páginas de destino",landingText:"Páginas atractivas para presentar productos y atraer clientes.",
+responsive:"Diseño adaptable",responsiveText:"Sitios web que funcionan bien en móviles, tabletas y ordenadores.",
+projectsTitle:"Mis proyectos",projectsDesc:"Algunos de mis trabajos de desarrollo web",roshan:"Roshan Academy",
+roshanText:"Una plataforma educativa en línea con enseñanza en pastún e inglés.",
+visit:"Visitar proyecto ↗",conceptText:"Diseños web profesionales para empresas y particulares.",
+build:"Construyamos juntos",ideaText:"¿Tienes una idea? Convirtámosla en un sitio web profesional.",
+start:"Iniciar proyecto ↗",contactTitle:"Trabajemos juntos",contactDesc:"¿Tienes un proyecto? Ponte en contacto.",
+great:"Construyamos algo increíble.",openText:"Estoy disponible para proyectos freelance y oportunidades remotas en todo el mundo.",
+email:"Correo electrónico",whatsappText:"Contáctame directamente para hablar de tu proyecto.",
+whatsappLink:"Hablar por WhatsApp ↗",linkedin:"Conectar conmigo ↗",rights:"Todos los derechos reservados.",
+footer:"Diseñado y desarrollado con dedicación."
+},
+de:{
+home:"Startseite",about:"Über mich",services:"Leistungen",projects:"Projekte",contact:"Kontakt",
+tag:"FREIBERUFLICHER WEBENTWICKLER",hero1:"Moderne Websites erstellen",hero2:"für Ihr Unternehmen.",
+heroText:"Ich erstelle professionelle, responsive und benutzerfreundliche Websites, die Unternehmen online stärken.",
+work:"Lassen Sie uns zusammenarbeiten",view:"Meine Arbeit ansehen",
+aboutTitle:"Über mich",aboutDesc:"Eine kurze Vorstellung meiner Arbeit",
+hello:"Hallo, ich bin Luqman Sayl.",
+aboutText:"Ich bin freiberuflicher Webentwickler und spezialisiere mich auf moderne Unternehmenswebsites.",
+aboutText2:"Mein Ziel ist es, Unternehmen und Einzelpersonen dabei zu helfen, ihre Dienstleistungen professionell online zu präsentieren.",
+skills:"Meine Fähigkeiten",servicesTitle:"Meine Leistungen",servicesDesc:"Professionelle Lösungen für Ihr Unternehmen",
+business:"Unternehmenswebsites",businessText:"Moderne Websites, die Ihr Unternehmen und Ihre Dienstleistungen präsentieren.",
+landing:"Landingpages",landingText:"Schöne Seiten, die Ihre Produkte präsentieren und Kunden gewinnen.",
+responsive:"Responsive Design",responsiveText:"Websites, die auf Smartphones, Tablets und Computern funktionieren.",
+projectsTitle:"Meine Projekte",projectsDesc:"Einige meiner Webentwicklungsarbeiten",roshan:"Roshan Academy",
+roshanText:"Eine Online-Lernplattform für Paschtu- und Englischunterricht.",
+visit:"Projekt ansehen ↗",conceptText:"Professionelle Webdesign-Konzepte für Unternehmen und Einzelpersonen.",
+build:"Lassen Sie uns gemeinsam etwas schaffen",ideaText:"Haben Sie eine Idee? Wir machen daraus eine professionelle Website.",
+start:"Projekt starten ↗",contactTitle:"Lassen Sie uns zusammenarbeiten",contactDesc:"Haben Sie ein Projekt? Kontaktieren Sie mich.",
+great:"Lassen Sie uns etwas Großartiges schaffen.",openText:"Ich bin offen für freiberufliche Projekte und Remote-Arbeit weltweit.",
+email:"E-Mail",whatsappText:"Kontaktieren Sie mich direkt, um Ihr Projekt zu besprechen.",
+whatsappLink:"Über WhatsApp chatten ↗",linkedin:"Auf LinkedIn verbinden ↗",rights:"Alle Rechte vorbehalten.",
+footer:"Mit Sorgfalt gestaltet und entwickelt."
+}
+};
+
+const grid = document.getElementById("languageGrid");
+const select = document.getElementById("languageSelect");
+
+languages.forEach(lang=>{
+ const option=document.createElement("option");
+ option.value=lang.id;
+ option.textContent=lang.flag+" "+lang.name;
+ select.appendChild(option);
+
+ const button=document.createElement("button");
+ button.className="language-option";
+ button.innerHTML="<span>"+lang.flag+"</span>"+lang.name;
+ button.addEventListener("click",()=>chooseLanguage(lang.id));
+ grid.appendChild(button);
+});
+
+function chooseLanguage(id){
+ const lang=languages.find(x=>x.id===id);
+ const words=translations[id]||translations.en;
+
+ document.documentElement.lang=id;
+ document.documentElement.dir=lang.dir;
+ document.body.dir=lang.dir;
+
+ document.querySelectorAll("[data-i]").forEach(el=>{
+  const key=el.getAttribute("data-i");
+  if(words[key])el.textContent=words[key];
+ });
+
+ document.getElementById("welcomeTitle").textContent =
+ id==="ps"?"روښانه ښه راغلاست":"Welcome to Luqman Sayl";
+ document.getElementById("welcomeSubtitle").textContent =
+ id==="ps"?"د خپلې خوښې ژبه وټاکئ":"Choose your preferred language to continue";
+
+ select.value=id;
+ try{localStorage.setItem("luqmanPortfolioLanguage",id)}catch(e){}
+ document.getElementById("welcome").style.display="none";
+}
+
+select.addEventListener("change",e=>chooseLanguage(e.target.value));
+
+let savedLanguage=null;
+try{savedLanguage=localStorage.getItem("luqmanPortfolioLanguage")}catch(e){}
+
+if(savedLanguage && translations[savedLanguage]){
+ chooseLanguage(savedLanguage);
+}else{
+ document.getElementById("welcome").style.display="flex";
+}
+</script>
+
 </body>
 </html>
