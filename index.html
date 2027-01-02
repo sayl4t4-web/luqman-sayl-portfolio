@@ -155,6 +155,17 @@ nav{padding:15px 0;flex-wrap:wrap}
 nav ul{gap:12px;flex-wrap:wrap;font-size:13px}
 .language-select{padding:8px}
 .hero{min-height:550px}
+ .hero .container{
+ grid-template-columns:1fr;
+}
+.hero-photo{
+ max-width:340px;
+ justify-self:center;
+ margin:0 auto 45px;
+}
+.hero-content{
+ padding:70px 0 25px;
+}
 section{padding:65px 0}
 .about-grid,.contact-grid,.services-grid,.projects-grid{grid-template-columns:1fr}
 .section-title{font-size:29px}
@@ -191,20 +202,33 @@ section{padding:65px 0}
  </div>
 </header>
 
+
 <main>
 <section class="hero" id="home">
  <div class="container">
   <div class="hero-content">
    <div class="tag" data-i="tag">FREELANCE WEB DEVELOPER</div>
-   <h1><span data-i="hero1">Building Modern Websites</span><br><span data-i="hero2">for Your Business.</span></h1>
+
+   <h1>
+    <span data-i="hero1">Building Modern Websites</span><br>
+    <span data-i="hero2">for Your Business.</span>
+   </h1>
+
    <p data-i="heroText">I create professional, responsive and user-friendly websites that help businesses build a strong online presence.</p>
+
    <div class="actions">
     <a class="btn" href="#contact" data-i="work">Let's Work Together</a>
     <a class="btn secondary" href="#projects" data-i="view">View My Work</a>
    </div>
   </div>
+
+  <div class="hero-photo">
+   <img src="Lluqman-workspace.png.png" alt="Developer working at a laptop in a modern workspace">
+  </div>
+
  </div>
 </section>
+
 
 <section id="about">
  <div class="container">
